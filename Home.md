@@ -1,1 +1,6 @@
 # Hitchhiker's guide to implementing Dynamics 365 for Finance and Operations (& Retail)
+
+Solutioning scenarios
+
+1. Supporting Cash on delivery at Point of Sale at Brick and Motor stores
+2. Solutioning e-commerce guest customers
