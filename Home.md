@@ -1,1 +1,1 @@
-Welcome to the project-madras wiki!
+# Hitchhiker's guide to implementing Dynamics 365 for Finance and Operations (& Retail)
