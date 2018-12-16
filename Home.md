@@ -4,3 +4,5 @@ Solutioning scenarios
 
 1. Supporting Cash on delivery at Point of Sale at Brick and Motor stores
 2. Solutioning e-commerce guest customers
+3. Supporting Paypal payment connector for e-commerce orders
+4. Solutioning Layaway
