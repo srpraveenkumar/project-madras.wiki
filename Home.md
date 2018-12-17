@@ -7,3 +7,6 @@ Solutioning scenarios
 3. Supporting Paypal payment connector for e-commerce orders
 4. Solutioning Layaway
 5. Loading transactions from Legacy Point of Sale during phased rollout of stores
+
+Setting up Demo Box
+1. Setup e-commerce store front on Retail SDK
